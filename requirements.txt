@@ -1,0 +1,6 @@
+numpy
+picos
+tqdm
+matplotlib
+scipy
+
